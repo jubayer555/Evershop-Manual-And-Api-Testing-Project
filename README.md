@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [Evershop Manual And API Testing](https://github.com/jubayer555/Evershop-Manual-And-Api-Testing-Project)
 
-- My Another Oriject [restful-booker API Testing](https://github.com/jubayer555/restful-booker-API-Testing)
+- My Another Project [restful-booker API Testing](https://github.com/jubayer555/restful-booker-API-Testing)
   
 - 🌱 I’m currently learning **Api Testing Manual And Automation**
 
